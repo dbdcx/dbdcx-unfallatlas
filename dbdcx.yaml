@@ -16,6 +16,7 @@ functions:
     parameters:
       - name: year
         type: bigint
+        description: The year of the accidents, 2016 or later.
 
 examples:
   - title: "The accidents of a year"
