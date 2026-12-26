@@ -1,0 +1,37 @@
+{
+ "metafiles": [],
+ "datasets": [
+  {
+   "name": "Unfallorte2025",
+   "title": "Punktgenaue Daten zu Straßenverkehrsunfällen in Deutschland für 2025",
+   "files": [
+    {
+     "name": "Unfallorte2025_EPSG25832_CSV.zip",
+     "size": "12598619",
+     "timestamp": "2026-07-07T07:47:16.637175"
+    },
+    {
+     "name": "Unfallorte2025_EPSG25832_Shape.zip",
+     "size": "29940099",
+     "timestamp": "2026-07-07T07:47:16.638175"
+    }
+   ]
+  },
+  {
+   "name": "Unfallorte2017",
+   "title": "Punktgenaue Daten zu Straßenverkehrsunfällen in Deutschland für 2017",
+   "files": [
+    {
+     "name": "Unfallorte2017_EPSG25832_CSV.zip",
+     "size": "8195026",
+     "timestamp": "2020-03-09T10:14:36"
+    },
+    {
+     "name": "Unfallorte2017_EPSG25832_Shape.zip",
+     "size": "20403150",
+     "timestamp": "2020-03-09T10:16:49"
+    }
+   ]
+  }
+ ]
+}

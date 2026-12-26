@@ -1,0 +1,28 @@
+name: unfallatlas
+title: "Unfallatlas: Road Accidents in Germany"
+description: >
+  The road accidents with injured people in Germany since 2016, each with its place, from the Unfallatlas of the
+  statistical offices.
+version: 0.0.1
+logo:
+  light_theme: logo/light.svg
+  dark_theme: logo/dark.svg
+  monochrome: logo/monochrome.svg
+
+functions:
+  - name: unfallatlas_accidents
+    kind: table
+    description: "The accidents of a year."
+    parameters:
+      - name: year
+        type: bigint
+
+examples:
+  - title: "The accidents of a year"
+    description: The first 10 rows.
+    function: unfallatlas_accidents
+    statements:
+      - |
+        SELECT *
+        FROM unfallatlas_accidents(2025)
+        LIMIT 10
