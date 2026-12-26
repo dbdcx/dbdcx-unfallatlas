@@ -3,7 +3,7 @@ title: "Unfallatlas: Road Accidents in Germany"
 description: >
   The road accidents with injured people in Germany since 2016, each with its place, from the Unfallatlas of the
   statistical offices.
-version: 0.0.2
+version: 0.0.3
 logo:
   light_theme: logo/light.svg
   dark_theme: logo/dark.svg
